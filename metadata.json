@@ -1,0 +1,6 @@
+{
+  "name": "クリエイティブ建築アリーナ",
+  "description": "フォートナイトのクリエイティブモード風のソロ建築・編集練習3Dブラウザゲーム",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
